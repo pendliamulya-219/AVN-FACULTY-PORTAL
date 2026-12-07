@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title": "Internal marks submission",
+    "body": "Please verify and submit internal assessment marks for the current semester by 15 December.",
+    "date": "2026-12-05",
+    "category": "Examination"
+  },
+  {
+    "id": 2,
+    "title": "Semester review meeting",
+    "body": "Department coordinators will meet on Friday at 2:30 PM in the seminar hall.",
+    "date": "2026-12-03",
+    "category": "Academic"
+  },
+  {
+    "id": 3,
+    "title": "ATAL Faculty Development Programme",
+    "body": "The AICTE ATAL Academy approved FDP on \"Adaptive Intelligent Circuits for Edge AI Devices\" was successfully inaugurated at AVNIET.",
+    "date": "2026-08-18",
+    "category": "Professional development"
+  },
+  {
+    "id": 4,
+    "title": "MSME Idea Hackathon 6.0",
+    "body": "Registrations are open for MSME Idea Hackathon 6.0 with funding up to ₹15 Lakhs. Apply through AVNIET (MSME Host Institute).",
+    "date": "2026-07-01",
+    "category": "Research"
+  },
+  {
+    "id": 5,
+    "title": "Admissions open — Academic Year 2026–27",
+    "body": "Admissions are open for B.Tech programmes in CSE, CSE (AI & ML), CSE (Data Science), CSE (Cyber Security), AI & DS, ECE, Civil and Mechanical.",
+    "date": "2026-06-15",
+    "category": "Admissions"
+  },
+  {
+    "id": 6,
+    "title": "Centers of Excellence inaugurated",
+    "body": "Centers of Excellence in Robotics & Drone Technology, sponsored by e-Yantra, IIT Bombay, were inaugurated on 23 March 2026.",
+    "date": "2026-03-23",
+    "category": "Achievement"
+  }
+]

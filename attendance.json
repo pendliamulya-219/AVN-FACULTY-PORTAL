@@ -1,0 +1,38 @@
+[
+  {
+    "id": "c81b8ada-37af-4085-b34a-00378db76393",
+    "date": "2026-12-07",
+    "course": "CSE — Data Structures",
+    "section": "A",
+    "present": 42,
+    "total": 48,
+    "facultyId": "SWETHA"
+  },
+  {
+    "id": "6695904e-c21e-45e9-b924-ffb54b5405ca",
+    "date": "2026-12-07",
+    "course": "CSE (Data Science) — Data Analytics",
+    "section": "A",
+    "present": 45,
+    "total": 50,
+    "facultyId": "SWETHA"
+  },
+  {
+    "id": "04ad0af7-f674-4cad-b73b-fefe233e9ae4",
+    "date": "2026-12-07",
+    "course": "CSE (AI & ML) — Machine Learning",
+    "section": "C",
+    "present": 49,
+    "total": 60,
+    "facultyId": "SWETHA"
+  },
+  {
+    "id": "3aa28a9d-e05e-4563-8307-afc915011b27",
+    "date": "2026-12-08",
+    "course": "CSE (AI & ML) — Machine Learning",
+    "section": "A",
+    "present": 35,
+    "total": 60,
+    "facultyId": "SWETHA"
+  }
+]
